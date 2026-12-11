@@ -3,9 +3,9 @@ import { ApisauceConfig, ApisauceInstance, create } from "apisauce";
 let apiClient: ApisauceInstance;
 
 const config: ApisauceConfig = {
-  baseURL: process.env.REACT_APP_API_BASE_URL,
+  baseURL: import.meta.env.REACT_APP_API_BASE_URL,
   headers: {
-    Authorization: process.env.REACT_APP_API_TOKEN,
+    Authorization: import.meta.env.REACT_APP_API_TOKEN,
     "Content-Type": "application/json",
   },
 };
